@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vacancies>
+    <vacancy>
+        <vacancyTitle> Software Developer </vacancyTitle>
+        <salary> 2000 </salary>
+        <noOfApplicants> 65 </noOfApplicants>
+        <vacancyStartDate> 2024-01-22 </vacancyStartDate>
+    </vacancy>
+  
+    <vacancy>
+        <vacancyTitle> Software Engineer </vacancyTitle>
+        <salary> 2500 </salary>
+        <noOfApplicants> 23 </noOfApplicants>
+        <vacancyStartDate> 2024-05-27 </vacancyStartDate>
+    </vacancy>
+  
+    <vacancy>
+        <vacancyTitle> Web Designer </vacancyTitle>
+        <salary> 2200 </salary>
+        <noOfApplicants> 54 </noOfApplicants>
+        <vacancyStartDate> 2024-06-13 </vacancyStartDate>
+    </vacancy>
+  
+    <vacancy>
+        <vacancyTitle> Web Developer </vacancyTitle>
+        <salary> 2150 </salary>
+        <noOfApplicants> 17 </noOfApplicants>
+        <vacancyStartDate> 2024-11-17 </vacancyStartDate>
+    </vacancy>
+</vacancies>
